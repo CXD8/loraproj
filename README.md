@@ -12,7 +12,6 @@ The main MCU is ESP32-S3. Featuring Semtech SX1276 lora IC with dual band capabi
 
 Contact: 
 
-![QR](images/loraproj-qr.png)
 该设备支持便捷的远距离点对点连接，配备 MagSafe 磁吸功能，并采用 Semtech LoRa 技术，可与各类移动设备配合使用。非常适合户外活动或偏远地区的探险场景。
 
 核心微控制器（MCU）采用 ESP32-S3，并搭载支持双频段的 Semtech SX1276 LoRa 芯片。设备外壳内集成了天线。配套的独立应用程序支持消息收发和游戏功能，同时还兼容 Meshtastic 协议。
@@ -28,6 +27,9 @@ Contact:
 ## How to use
 - Flash the firmware using Ardiuno IDE
 - IF using AP mode, connect to the ESP32's wifi connection or BLE.
+
+![QR](images/loraproj-qr.png)
+
 ## PCB
 ![PCB](images/lora_pcbf.PNG)
 ![PCB](images/lora_pcbb.png)
