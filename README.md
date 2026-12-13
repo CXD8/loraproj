@@ -1,7 +1,7 @@
-The repository source files are updating soon
-Contact(Coming soon)
-Wechat:
-Email:
+The repository source files are updating soon  
+Contact(Coming soon)  
+Wechat:  
+Email:  
 
 The device enables convient long range peer to peer connection, with magsafe. using Semtech LORA  from any mobile device. Ideal for outdoor, or remote adventure.
 
