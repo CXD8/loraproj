@@ -1,9 +1,6 @@
-# loraproj
-This project aims to be a convent way to enable Lora communication on any mobile device wirelessly.  
-Connect to the Lora device using BLE or to its wifi connection.  
-It aims to enable all kinds of P2P features from messaging to gaming.  
-This project was a unqiue way to explore RF circuits.  
+The device enables convient long range peer to peer connection, with magsafe. using Semtech LORA  from any mobile device. Ideal for outdoor, or remote adventure.
 
+The main MCU is ESP32-S3. Featuring Semtech SX1276 lora IC with dual band capability. The housing integrated antenna built in. It features standalone app, with messaging and gaming, it also has capability to enable Meshtastic.
 ## Features
 - ESPRESSIF ESP S3 N16R8 (2.5ghz + BLE)
 - SEMTECH SX1276 (DUAL SUB GHZ LORA 915mhz +  470mhz - use in accordance to regulations use in your jurisdiction)
