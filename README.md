@@ -1,4 +1,4 @@
-The repository source files are updating soon  
+The repository source files are updating soon (firmware and pcb)  
 Contact(Coming soon)  
 Wechat:  
 Email:  
