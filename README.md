@@ -10,6 +10,21 @@ The main MCU is ESP32-S3. Featuring Semtech SX1276 lora IC with dual band capabi
 - Compact and slim device ~13mm width
 - Magsafe compatible
 
+Contact: 
+
+![QR](images/loraproj-qr.png)
+该设备支持便捷的远距离点对点连接，配备 MagSafe 磁吸功能，并采用 Semtech LoRa 技术，可与各类移动设备配合使用。非常适合户外活动或偏远地区的探险场景。
+
+核心微控制器（MCU）采用 ESP32-S3，并搭载支持双频段的 Semtech SX1276 LoRa 芯片。设备外壳内集成了天线。配套的独立应用程序支持消息收发和游戏功能，同时还兼容 Meshtastic 协议。
+## 功能特性
+- ESPRESSIF ESP32-S3 N16R8（支持 2.4GHz Wi-Fi + BLE）
+- SEMTECH SX1276（支持双频段 Sub-GHz LoRa，涵盖 915MHz 和 470MHz —— 请根据您所在地区的法规合规使用）
+- 支持通过 Wi-Fi AP 模式或基于 BLE 的网页应用与移动设备进行无线连接
+- 长效续航：内置约 1000mAh 电池，配备 Microchip MCP73871 充电管理芯片
+- 支持 USB 5V 电源输入
+- 设计紧凑轻薄，厚度约 13mm
+- 兼容 MagSafe 磁吸系统
+
 ## How to use
 - Flash the firmware using Ardiuno IDE
 - IF using AP mode, connect to the ESP32's wifi connection or BLE.
