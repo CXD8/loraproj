@@ -1,3 +1,5 @@
+The repository source files are updating soon
+
 The device enables convient long range peer to peer connection, with magsafe. using Semtech LORA  from any mobile device. Ideal for outdoor, or remote adventure.
 
 The main MCU is ESP32-S3. Featuring Semtech SX1276 lora IC with dual band capability. The housing integrated antenna built in. It features standalone app, with messaging and gaming, it also has capability to enable Meshtastic.
